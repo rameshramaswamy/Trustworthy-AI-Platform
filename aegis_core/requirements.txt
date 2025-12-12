@@ -1,0 +1,34 @@
+torch
+torchvision
+pydicom
+minio
+numpy
+psycopg2-binary
+pydantic>=2.0
+pydantic-settings
+tenacity
+structlog
+sqlalchemy[asyncio]
+asyncpg
+aiofiles
+diskcache
+fastapi
+uvicorn
+python-multipart
+captum
+matplotlib
+httpx
+prometheus-fastapi-instrumentator
+python-magic; sys_platform == 'linux' 
+python-magic-bin; sys_platform == 'win32'
+cachetools
+fabric-sdk-py
+nest_asyncio
+evidently
+pandas
+scikit-learn
+hvac
+cachetools
+requests
+pydantic
+cryptography
